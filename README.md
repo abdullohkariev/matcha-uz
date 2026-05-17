@@ -45,3 +45,7 @@ matcha-cafe/
 - **Address:** Akay City, ул. Кары Ниязи 11, Tashkent
 - **Hours:** Daily 10:00 – 23:00
 - **Instagram:** [@matcha.uz](https://www.instagram.com/matcha.uz)
+
+---
+
+Built by [Shosh Digital](https://shoshdigital.uz)
