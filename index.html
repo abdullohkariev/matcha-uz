@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f3ecdb" />
+  <title>matcha: — место, где встречаются любители матча · Ташкент</title>
+  <meta name="description" content="matcha: — кофейня в Ташкенте (Акай Сити). Авторские напитки на церемониальной матча. Открыто ежедневно 10:00–23:00." />
+
+  <!-- Open Graph / social cards -->
+  <meta property="og:title" content="matcha: cafe — Ташкент" />
+  <meta property="og:description" content="Место, где встречаются любители матча. Акай Сити, ул. Кары Ниязи 11. 10:00–23:00." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =============== HEADER =============== -->
+  <header class="site">
+    <div class="container nav">
+      <a href="#top" class="lockup brand">matcha<span class="colon">:</span></a>
+      <ul>
+        <li><a href="#place"><span class="dot">/</span>place</a></li>
+        <li><a href="#menu"><span class="dot">/</span>menu</a></li>
+        <li><a href="#ritual"><span class="dot">/</span>ritual</a></li>
+        <li><a href="#visit"><span class="dot">/</span>visit</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =============== MOBILE NAV =============== -->
+  <nav class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <ul>
+      <li><a href="#place"><span class="dot">/</span>place</a></li>
+      <li><a href="#menu"><span class="dot">/</span>menu</a></li>
+      <li><a href="#ritual"><span class="dot">/</span>ritual</a></li>
+      <li><a href="#visit"><span class="dot">/</span>visit</a></li>
+    </ul>
+  </nav>
+
+  <!-- =============== HERO =============== -->
+  <section class="hero" id="top" style="border-top:none">
+    <div class="whisk-wrap" aria-hidden="true">
+      <svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="bowlGrad" cx="50%" cy="40%" r="60%">
+            <stop offset="0%" stop-color="#84d05a"/>
+            <stop offset="60%" stop-color="#4a6f2a"/>
+            <stop offset="100%" stop-color="#1f3611"/>
+          </radialGradient>
+        </defs>
+        <g class="ring">
+          <circle cx="180" cy="180" r="158" fill="none" stroke="#1f3611" stroke-width="1" stroke-dasharray="2 6" opacity="0.5"/>
+          <circle cx="180" cy="180" r="170" fill="none" stroke="#1f3611" stroke-width="0.8" opacity="0.25"/>
+        </g>
+        <ellipse cx="180" cy="220" rx="120" ry="36" fill="#1f3611" opacity="0.18"/>
+        <path d="M70 175 Q180 270 290 175 Q255 200 180 200 Q105 200 70 175 Z" fill="url(#bowlGrad)"/>
+        <ellipse cx="180" cy="175" rx="110" ry="22" fill="#84d05a" opacity="0.95"/>
+        <ellipse cx="180" cy="175" rx="110" ry="22" fill="none" stroke="#1f3611" stroke-width="1.5"/>
+        <ellipse cx="155" cy="172" rx="22" ry="6" fill="#e8f5d4" opacity="0.85"/>
+        <ellipse cx="200" cy="170" rx="14" ry="4" fill="#e8f5d4" opacity="0.7"/>
+        <g transform="translate(180 130) rotate(-10)">
+          <rect x="-4" y="-100" width="8" height="60" rx="2" fill="#d9c89e"/>
+          <rect x="-6" y="-44" width="12" height="14" rx="2" fill="#b89c66"/>
+          <g stroke="#e8d9b1" stroke-width="1.6" fill="none" stroke-linecap="round">
+            <path d="M-22 -28 Q-22 30 0 50"/>
+            <path d="M-14 -28 Q-14 32 0 50"/>
+            <path d="M-6 -28 Q-6 34 0 50"/>
+            <path d="M2 -28 Q2 34 0 50"/>
+            <path d="M10 -28 Q10 32 0 50"/>
+            <path d="M18 -28 Q18 30 0 50"/>
+            <path d="M22 -28 Q22 28 0 50"/>
+            <path d="M-18 -28 Q-18 32 0 50"/>
+            <path d="M14 -28 Q14 32 0 50"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <div class="container hero-grid">
+      <div>
+        <h1 class="reveal r2">matcha<span class="colon">:</span><span class="suffix">cafe</span></h1>
+      </div>
+      <div class="hero-meta">
+        <p class="hero-tagline reveal r3">
+          Место, где встречаются <em>любители матча.</em>
+          <br/>
+          <span style="color:#5a8a3a">A quiet ceremony, served daily.</span>
+        </p>
+        <div class="hero-side reveal r4">
+          <div class="row">
+            <span class="k">Hours</span>
+            <span class="v">Ежедневно<br/><span class="mono" style="font-size:13px;color:var(--matcha-deep)">10:00 — 23:00</span></span>
+          </div>
+          <div class="row">
+            <span class="k">Where</span>
+            <a class="v" href="https://maps.app.goo.gl/YQb3c8aEigVzAWVk9" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--rule-strong)">Акай Сити<br/><span style="color:var(--ink-soft)">ул. Кары Ниязи, 11</span></a>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== MARQUEE =============== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marquee-track"></div>
+  </div>
+
+  <!-- =============== PLACE =============== -->
+  <section id="place">
+    <div class="container">
+      <div class="head-row scroll-rise">
+        <div class="ix">about / о нас</div>
+      </div>
+
+      <div class="section-head scroll-rise">
+        <h2 class="lockup">matcha<span class="colon">:</span><span class="suffix">place</span></h2>
+        <p class="lede">Маленькая кофейня в Ташкенте, где <em>матча — не тренд, а ритуал.</em> Мы готовим на 100% церемониальной матча весеннего сбора, привезённой напрямую из Удзи. Никакой пыли, никаких порошков из супермаркета — только цвет, вкус и текстура, ради которых это всё затевалось.</p>
+      </div>
+
+      <div class="place-grid">
+        <article class="place-card pc-1 scroll-rise">
+          <span class="num">01</span>
+          <div>
+            <h3>Чай из Удзи,<br/>а не из банки.</h3>
+            <p>Свежая партия церемониальной матча приезжает каждой весной. Halal-сертификат, SGS, и 100% pure — без добавок и красителей.</p>
+          </div>
+        </article>
+        <article class="place-card pc-2 scroll-rise" style="transition-delay:.08s">
+          <span class="num">02</span>
+          <div>
+            <h3>Авторские<br/>напитки.</h3>
+            <p>16 позиций — от классической матча латте до Mont Blanc, бамбла и матча на кокосовой воде. Мы любим экспериментировать с фруктовыми слоями.</p>
+          </div>
+        </article>
+        <article class="place-card pc-3 scroll-rise" style="transition-delay:.16s">
+          <span class="num">03</span>
+          <div>
+            <h3>Без молока?<br/>Тоже да.</h3>
+            <p>Кокосовое, овсяное, безлактозное — за <span class="mono" style="color:var(--matcha-deep)">+20 000</span>. Сахарозаменитель и сироп агавы — бесплатно.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== MENU =============== -->
+  <section id="menu" style="background:var(--cream)">
+    <div class="container">
+      <div class="head-row scroll-rise">
+        <div class="ix">menu </div>
+      </div>
+
+      <div class="section-head scroll-rise">
+        <h2 class="lockup">matcha<span class="colon">:</span><span class="suffix">menu</span></h2>
+        <p class="lede">Наш стандарт — церемониальная матча. Базовые сорта <em>усуча</em> и <em>койча</em> — для тех, кто хочет чистый вкус. Всё остальное — на молоке, кокосовой воде, со льдом, с фруктами.</p>
+      </div>
+
+      <div class="grades scroll-rise">
+        <span class="grade"><span class="em">усуча</span> · light grade <span class="price">25 000 UZS</span></span>
+        <span class="grade"><span class="em">койча</span> · thick grade <span class="price">30 000 UZS</span></span>
+      </div>
+
+      <!-- ===== signatures ===== -->
+      <div class="menu-cat scroll-rise">
+        <div class="cat-head">
+          <h3>signatures <span class="em">/ авторские</span></h3>
+          <span></span>
+          <span class="cat-note">Слоёные напитки на матча — фрукты, сиропы, газация</span>
+        </div>
+        <div class="menu-grid" id="grid-sig"></div>
+      </div>
+
+      <!-- ===== latte ===== -->
+      <div class="menu-cat scroll-rise">
+        <div class="cat-head">
+          <h3>latte <span class="em">/ латте</span></h3>
+          <span></span>
+          <span class="cat-note">Тёплое, холодное, с пенкой и крем-чизом</span>
+        </div>
+        <div class="menu-grid" id="grid-latte"></div>
+      </div>
+
+      <!-- ===== tea ===== -->
+      <div class="menu-cat scroll-rise">
+        <div class="cat-head">
+          <h3>tea <span class="em">/ чаи без матчи</span></h3>
+          <span></span>
+          <span class="cat-note">Освежающие фруктовые сочетания</span>
+        </div>
+        <div class="menu-grid" id="grid-tea"></div>
+      </div>
+
+      <div class="menu-foot scroll-rise">
+        <div class="label"><strong>Альтернативное молоко.</strong> Безлактозное, кокосовое или овсяное — заменим в любом напитке.</div>
+        <div class="price">+20 000 UZS</div>
+      </div>
+      <div class="legend scroll-rise">
+        <span><span class="badge">M</span>Можем заменить молоко на безлактозное</span>
+        <span><span class="badge">♥</span>Сахарозаменитель / сироп агавы</span>
+      </div>
+
+      <!-- ===== desserts ===== -->
+      <div class="menu-cat scroll-rise" style="margin-top: clamp(36px, 6vw, 72px)">
+        <div class="cat-head">
+          <h3>desserts <span class="em">/ десерты</span></h3>
+          <span></span>
+          <span class="cat-note">Авторские сладости с матча</span>
+        </div>
+        <div class="dessert-grid" id="grid-dessert"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== RITUAL =============== -->
+  <section id="ritual">
+    <div class="container">
+      <div class="head-row scroll-rise">
+        <div class="ix" style="color:var(--matcha-bright)">retail · take home</div>
+      </div>
+
+      <div class="section-head scroll-rise">
+        <h2 class="lockup">matcha<span class="colon">:</span><span class="suffix">ritual</span></h2>
+        <p class="lede">Свежая партия церемониальной матча <em>весеннего сбора</em> уже в наличии. Премиальное качество: насыщенный вкус, яркий цвет и идеальная текстура для латте и авторских напитков.</p>
+      </div>
+
+      <div class="ritual-grid">
+        <div class="photo scroll-rise">
+          <img src="assets/tin.jpg" alt="100% PURE CEREMONIAL MATCHA — банка matcha: на белой гальке" loading="lazy" />
+        </div>
+        <div class="copy scroll-rise" style="transition-delay:.12s">
+          <div class="certs">
+            <span class="cert">100% pure</span>
+            <span class="cert">halal</span>
+            <span class="cert">SGS</span>
+            <span class="cert">spring 2026</span>
+          </div>
+          <h3>Идеально для<br/>домашних чайных<br/>церемоний.</h3>
+          <p>Идеальная текстура для латте, авторских напитков и классического приготовления усуча и койча. Знаком SGS и сертификатом халяль подтверждено качество.</p>
+          <div class="price-block">
+            <div>
+              <div class="pp">30 граммов</div>
+              <div class="pv">140 000 сум</div>
+            </div>
+            <div style="text-align:right;font-family:var(--f-mono);font-size:11px;letter-spacing:0.16em;color:var(--matcha-glow);text-transform:uppercase;white-space:nowrap">только в магазине</div>
+          </div>
+          <div class="footnote">Доступна только в нашем пространстве — Акай Сити, Кары Ниязи 11.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== VISIT =============== -->
+  <section id="visit">
+    <div class="container">
+      <div class="head-row scroll-rise">
+        <div class="ix">visit / contacts</div>
+      </div>
+
+      <div class="section-head scroll-rise">
+        <h2 class="lockup">matcha<span class="colon">:</span><span class="suffix">visit</span></h2>
+        <p class="lede">Заходите за чашкой матча, оставайтесь на час. Мы открыты <em>каждый день</em> до 23:00.</p>
+      </div>
+
+      <div class="visit-grid">
+        <div class="visit-block where scroll-rise">
+          <span class="label">where to find us</span>
+          <div class="addr">Акай Сити,<br/>ул. Кары Ниязи, <em class="em">11</em></div>
+          <div class="addr-en">Akay City · Kary Niyazi street 11 · Tashkent</div>
+          <a class="map-link" href="https://maps.app.goo.gl/YQb3c8aEigVzAWVk9" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            Открыть в Google Maps
+          </a>
+        </div>
+
+        <div class="visit-block hours scroll-rise" style="transition-delay:.08s">
+          <span class="label">hours</span>
+          <ul class="hours-list" id="hours-list"></ul>
+        </div>
+
+        <div class="visit-block reach scroll-rise" style="transition-delay:.16s">
+          <span class="label">reach us</span>
+          <div class="reach-list">
+            <a class="reach-item" href="tel:+998999988877">
+              <span class="k">phone</span>
+              <span class="v">+998 99 998 88 77</span>
+            </a>
+            <a class="reach-item" href="tel:+998772788877">
+              <span class="k">phone</span>
+              <span class="v">+998 77 278 88 77</span>
+            </a>
+            <a class="reach-item" href="https://www.instagram.com/matcha.uz" target="_blank" rel="noopener">
+              <span class="k">instagram</span>
+              <span class="v"><span class="em">@</span>matcha.uz</span>
+            </a>
+            <a class="reach-item" href="#" id="uzum-link">
+              <span class="k">delivery</span>
+              <span class="v">Uzum Tezkor</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="check-row scroll-rise" style="transition-delay:.22s">
+          <span class="k">average check</span>
+          <span class="v">от <em class="em">50 000</em> до <em class="em">100 000</em> UZS на человека</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== VOICES =============== -->
+  <section id="voices">
+    <div class="container scroll-rise">
+      <div class="stars" aria-label="5 stars">★ ★ ★ ★ ★</div>
+      <blockquote>
+        The best <span class="em-mark">matcha</span> cafe in Tashkent — the staff are <span class="em-mark">extra friendly</span>.
+      </blockquote>
+      <div class="attribution">
+        <span>·</span>
+        <span>Local Expert</span>
+        <span>·</span>
+      </div>
+    
+    </div>
+  </section>
+
+  <!-- =============== FOOTER =============== -->
+  <footer class="site">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="brand-block">
+          <div class="lockup">matcha<span class="colon">:</span></div>
+          <p>A quiet ceremony, served daily, in central Tashkent.</p>
+        </div>
+
+        <div class="fcol">
+          <h4>Visit</h4>
+          <ul>
+            <li><a href="https://maps.app.goo.gl/YQb3c8aEigVzAWVk9" target="_blank" rel="noopener">Akay City, Кары Ниязи 11</a></li>
+            <li><a href="#visit">10:00 — 23:00 · ежедневно</a></li>
+            <li><a href="#visit">Average check 50–100k</a></li>
+          </ul>
+        </div>
+
+        <div class="fcol">
+          <h4>Reach</h4>
+          <ul>
+            <li><a href="tel:+998999988877">+998 99 998 88 77</a></li>
+            <li><a href="tel:+998772788877">+998 77 278 88 77</a></li>
+            <li><a href="https://www.instagram.com/matcha.uz" target="_blank" rel="noopener"><span class="em">@</span>matcha.uz</a></li>
+          </ul>
+        </div>
+
+        <div class="fcol">
+          <h4>Order</h4>
+          <ul>
+            <li><a href="#" id="uzum-link2">Uzum Tezkor — доставка</a></li>
+            <li><a href="#ritual">Ceremonial matcha · 30g</a></li>
+            <li><a href="#menu">Полное меню</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="fcredit">
+        <span>© <span id="year"></span> matcha: cafe · Tashkent</span>
+        
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>
