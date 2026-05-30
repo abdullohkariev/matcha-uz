@@ -104,28 +104,8 @@ const oneSet = mqWords.map(w => `<span>${w}</span><span class="dot">✦</span>`)
 track.innerHTML = oneSet + oneSet; // duplicate for seamless loop
 
 /* ---------- HOURS LIST + STATUS ---------- */
-const days = [
-  { ru: "Понедельник", en: "Mon" },
-  { ru: "Вторник",     en: "Tue" },
-  { ru: "Среда",       en: "Wed" },
-  { ru: "Четверг",     en: "Thu" },
-  { ru: "Пятница",     en: "Fri" },
-  { ru: "Суббота",     en: "Sat" },
-  { ru: "Воскресенье", en: "Sun" },
-];
-
-// Use Tashkent timezone so the highlight is correct for visitors anywhere.
-const tzDay = new Intl.DateTimeFormat('en-US', {
-  timeZone: 'Asia/Tashkent', weekday: 'short'
-}).format(new Date());
-const tzMap = { Mon:0, Tue:1, Wed:2, Thu:3, Fri:4, Sat:5, Sun:6 };
-const todayIdx = tzMap[tzDay] ?? 0;
-
 const hl = document.getElementById('hours-list');
-hl.innerHTML = days.map((d, i) => {
-  const today = i === todayIdx ? ' class="today"' : '';
-  return `<li${today}><span class="day">${d.ru}</span><span class="time">10:00 — 23:00</span></li>`;
-}).join('');
+hl.innerHTML = `<li class="today"><span class="day">Каждый день</span><span class="time">10:00 — 23:00</span></li>`;
 
 // Open / closed status pill — Tashkent time (UTC+5)
 function tashkentHourFraction() {
