@@ -13,6 +13,26 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ru_RU" />
 
+  <!-- Favicon -->
+  <link rel="icon" id="favicon" type="image/png" href="assets/logo.jpg">
+  <script>
+    const img = new Image();
+    img.onload = () => {
+      const c = document.createElement('canvas');
+      c.width = c.height = 64;
+      const ctx = c.getContext('2d');
+      ctx.beginPath();
+      ctx.arc(32, 32, 32, 0, Math.PI * 2);
+      ctx.clip();
+      const size = Math.min(img.width, img.height);
+      const ox = (img.width - size) / 2;
+      const oy = (img.height - size) / 2;
+      ctx.drawImage(img, ox, oy, size, size, 0, 0, 64, 64);
+      document.getElementById('favicon').href = c.toDataURL('image/png');
+    };
+    img.src = 'assets/logo.jpg';
+  </script>
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
